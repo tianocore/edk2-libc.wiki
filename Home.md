@@ -9,3 +9,7 @@ The `edk2-libc` repository contains a port of libc to a UEFI environment along w
 The EDK II LIBC Project is composed of packages. The maintainers for each package are listed in [Maintainers.txt](https://github.com/tianocore/edk2-libc/blob/master/Maintainers.txt).
 
 You may want refer to the [Readme.md](https://github.com/tianocore/edk2-libc/blob/master/Readme.md) to know more about project and contributions to the project.
+
+# Projects hosted in edk2-libc repo
+
+* [Python UEFI](https://github.com/tianocore/edk2-libc/wiki/Python-UEFI)
