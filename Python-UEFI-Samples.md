@@ -12,15 +12,15 @@ Depending on the input values EAX and ECX the cpuid function returns different i
 
 1. The following code snippet demonstrates how to read the CPUID of the given platform from UEFI shell using Python script.
 import edk2
-
+```
 # eax=0x1 and ecx=0 => result in getting the CPUID of the platform
 eax=0x01
 ecx=0x00
 x=edk2.cpuid(eax, ecx)
 print(hex(x[0]))
-
+```
 2. The following code snippet demonstrates how to read vendor id string of the given platform from UEFI shell using Python script.
-
+```
 import edk2
 
 # utility function to convert 32 bit hexadecimal data into bytes data type
@@ -50,6 +50,6 @@ print(data)
 vendor_string = [chr(item) for item in data]
 
 print("Vendor String = {}".format(vendor_string))
+```
 
-
-# This page will be updated with more sample code
+This page will be updated with more sample code
