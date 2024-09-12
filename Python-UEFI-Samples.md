@@ -78,4 +78,14 @@ print('Vendor Id : {:#x}'.format(vendor_id))
 print('Device Id : {:#x}'.format(device_id))
 ```
 
+# **Using Chipsec Open Source Tool from UEFI shell**
+
+[`chipsec`](https://github.com/chipsec/chipsec) is a framework for analyzing the security of PC platforms including hardware, system firmware (BIOS/UEFI), and platform components. Chipsec is supported on UEFI shell with the help of Python UEFI interpreter.
+
+`chipsec` tool provides a lot of utilities to work with SMBIOS, ACPI, Platform registers and etc. 
+You may go through the `chipsec tool's` [user manual](https://github.com/chipsec/chipsec/blob/main/chipsec-manual.pdf) to learn more about the commands supported and their usage.
+
+You may download the latest version of chipsec code from open source [git repo](https://github.com/chipsec/chipsec)
+
+
 This page will be updated with more sample code
