@@ -54,4 +54,28 @@ vendor_string = [chr(item) for item in data]
 print("Vendor String = {}".format(vendor_string))
 ```
 
+# **Working with PCI/PCIe configuration spaces:**
+This section provides sample code snippets to read / write the PCI/PCIe configuration space registers.
+The edk2 module provides the necessary APIs to perform these operations.
+* `readpci` - This function can be used to read the PCI / PCIe extended configuration space.
+              function signature:
+              readpci(bus, dev, func, addr, size) -> (int)
+
+* `writepci` - This function can be used to write the PCI/PCIe extended configuration space.
+
+1. The following code snippet demonstrates how to read vendor id and device id values from a specific PCI device
+by using the bus, device, function, offset and the size of the data to read as input parameters to `readpci` function.
+```python
+import edk2
+
+# Read the vendor id and device id from B:D:F (0:2:0) this is the typical BDF value
+# for the Integrated graphics device on Intel platforms.
+data = edk2.readpci(0, 2, 0, 0, 4)
+vendor_id = data & 0xFFFF
+device_id = (data >> 16) & 0xFFFF
+
+print('Vendor Id : {:#x}'.format(vendor_id))
+print('Device Id : {:#x}'.format(device_id))
+```
+
 This page will be updated with more sample code
