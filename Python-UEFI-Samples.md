@@ -98,7 +98,7 @@ wrmsr - Function to write the MSR value
 ```python
 import edk2
 
-# 0xE8 is an performance counter register
+# 0xE8 is a performance counter MSR
 data = edk2.rdmsr(0xE8)
 print("Lower 32 bit data {:#x}".format(data[0]))
 print("Higher 32 bit data {:#x}".format(data[1]))
