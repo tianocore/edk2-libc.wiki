@@ -81,6 +81,29 @@ print('Vendor Id : {:#x}'.format(vendor_id))
 print('Device Id : {:#x}'.format(device_id))
 ```
 
+# **Working MSR - Module Specific Registers:**
+`edk2` module provides APIs to read and write the MSR registers.
+This section provides some sample code snippets to read / write the MSR registers
+rdmsr - Function to read the MSR value
+        rdmsr(msr) -> (lower_32bits, higher_32bits)
+        This function takes `msr` value as input and returns the lower & higher 32 bits data as a tuple.
+        MSRs are 64 bit registers.
+ 
+wrmsr - Function to write the MSR value
+        wrmsr(msr, lower_32bits, higher_32bits) -> None
+        This function takes `msr`, lower and higher 32 bit data of the msr as input.
+        Writes combined 64 bit value generated from lower and higher 32 bit data into the `msr` register.
+
+1. The code snippet below demonstrates reading of the IA32_APERF (0xE8) an architectural MSR from UEFI shell
+```python
+import edk2
+
+# 0xE8 is an performance counter register
+data = edk2.rdmsr(0xE8)
+print("Lower 32 bit data {:#x}".format(data[0]))
+print("Higher 32 bit data {:#x}".format(data[1]))
+```
+
 # **Using Chipsec Open Source Tool from UEFI shell**
 
 [`chipsec`](https://github.com/chipsec/chipsec) is a framework for analyzing the security of PC platforms including hardware, system firmware (BIOS/UEFI), and platform components. Chipsec is supported on UEFI shell with the help of Python UEFI interpreter.
