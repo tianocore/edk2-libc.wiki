@@ -2,7 +2,7 @@ This wiki page provides sample code to use Python UEFI provided capabilities to 
 Use Python UEFI to read certain platform registers such as PCIe configuration space, Module Specific Registers (MSRs), IO Port registers,
 MMIO registers, [CPUID](https://wiki.osdev.org/CPUID)instructions execution and etc.
 
-You may follow this wiki page to [build and deploy](https://github.com/tianocore/edk2-libc/wiki/Python-UEFI) Python UEFI interpreter
+You may follow this wiki page to [build and deploy](https://github.com/tianocore/edk2-libc/wiki/Python-UEFI) Python UEFI interpreter.
 You may also use the pre-built Python UEFI interpreter available [here](https://github.com/tianocore/edk2-libc/releases/tag/v3.6.8.1)
 
 # **Executing CPUID Instructions:**
