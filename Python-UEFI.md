@@ -131,5 +131,5 @@ Alternatively, you could create a FAT32 partition on your system and copy the co
 
 ## 8. Pre-build Python UEFI interpreter package from edk2-libc repo
 The pre-built Python UEFI interpreter packages are available at:
-- Artifacts built using VS2019 tool chain: [VS2019 Artifacts](https://github.com/tianocore/edk2-libc/actions/runs/9788764204/artifacts/1666612053)
-- Artifacts built using GCC tool chain: [GCC Artifacts](https://github.com/tianocore/edk2-libc/actions/runs/9788764199/artifacts/1666613814)
+- Artifacts built using VS2019 tool chain: [VS2019 Artifacts](https://github.com/tianocore/edk2-libc/releases/tag/v3.6.8.1)
+- Artifacts built using GCC tool chain: [GCC Artifacts](https://github.com/tianocore/edk2-libc/releases/tag/v3.6.8.1)
