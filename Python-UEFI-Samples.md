@@ -5,7 +5,7 @@ MMIO registers, [CPUID](https://wiki.osdev.org/CPUID)instructions execution and 
 You may follow this wiki page to [build and deploy](https://github.com/tianocore/edk2-libc/wiki/Python-UEFI) Python UEFI interpreter.
 You may also use the pre-built Python UEFI interpreter available [here](https://github.com/tianocore/edk2-libc/releases/tag/v3.6.8.1)
 
-# **Executing CPUID Instructions:**
+# **Executing with CPUID Instructions:**
 
 Python UEFI has a built in module known as edk2 module which provides APIs to perform the basic register read/write operations.
 
@@ -81,7 +81,7 @@ print('Vendor Id : {:#x}'.format(vendor_id))
 print('Device Id : {:#x}'.format(device_id))
 ```
 
-# **Working MSR - Module Specific Registers:**
+# **Working with MSR - Module Specific Registers:**
 `edk2` module provides APIs to read and write the MSR registers.
 This section provides some sample code snippets to read / write the MSR registers
 rdmsr - Function to read the MSR value
